@@ -10,7 +10,7 @@
 8. _Close_ the _Manage update sites_ window
 9. _Apply changes_
 10. Restart ImageJ2/FIJI
-11. Check if _G-ratio_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
+11. Check if _NeuroMol Lab_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
 
 ![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
