@@ -16,7 +16,14 @@
 
 **Figure 1.** _Manage update sites_ window. An update site is a web space used by the _ImageJ Updater_ which enables users to share their macros, scripts and plugins. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
-
+# **Pre-processing**
+1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+2. Run _pre-CellProfiler_ (Plugins>NeuroMol Lab>OPC-diff>pre-CellProfiler)
+3. A dialog window is to pop-up
+4. Browse the **directory** containing the image dataset to be pre-processed
+5. _OK_
+6. Wait until the macro is done (it may take a few minuts, depending on the dataset size)
+7. Find the output folder in the parent directory of the original folder. It will be named after the original folder adding the sufix '_pre-processed'
 
 # **References**
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
