@@ -1,23 +1,24 @@
-# **Download**
-1. Access the [Oligodendrocyte_Differentiation](https://github.com/paucabar/Oligodendrocyte_Differentiation) GitHub repository
-2. Click on the _Clone or download_ dropdown menu
-3. _Download ZIP_
-4. Unzip files
-# **Preprocess**
-Preprocessing steps of the bioimage analysis workflow are performed using the _Oligodendrocyte_Differentiation_preprocessing_ ImageJ macro (IJM). The main steps of the preprocessing workflow are: i) rename the files, ii) create a flat-field image per coverslip and channel*, iii) correct non-uniform illumination*, iv) reduce dimensions (3D -> 2D), v) normalize and vi) subtract background.
+# **Installation**
 
-_(*) Only when applying illumination correction (NOT RECOMENDED, unless validated in the image dataset). Please install the [BaSiC plugin](https://www.helmholtz-muenchen.de/icb/research/groups/quantitative-single-cell-dynamics/software/basic/index.html) [4] in order to enable the illumination correction steps. It can be done by adding the BaSiC update site to the ImageJ Updater (Help > Update...)_
+1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+2. Start the ImageJ Updater [Help>Update...]
+3. Click on _Manage update sites_
+4. Click on _Add update site_ (see Figure 1)
+5. A _New_ row is to be created at the bottom of the update sites list
+6. Type **NeuroMol Lab** in the _Name_ column
+7. Type **http://sites.imagej.net/Paucabar/** in the _URL_ column
+8. _Close_ the _Manage update sites_ window
+9. _Apply changes_
+10. Restart ImageJ2/FIJI
+11. Check if _G-ratio_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
 
-1. Start ImageJ2/FIJI [1-3]
-2. Drag and drop the _Oligodendrocyte_Differentiation_preprocessing.ijm_ file into the ImageJ bar
-3. Run the macro
+![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
-![dialogue box 1](https://user-images.githubusercontent.com/39589980/58370631-1f6a3c80-7f09-11e9-9a12-658428af14f4.png)
+**Figure 1.** _Manage update sites_ window. An update site is a web space used by the _ImageJ Updater_ which enables users to share their macros, scripts and plugins. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
-**Figure 1.** Initial dialogue box
+
 
 # **References**
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
 2. Rueden CT, Schindelin J, Hiner MC, DeZonia BE, Walter AE, Arena ET, Eliceiri KW (2017). [ImageJ2: ImageJ for the next generation of scientific image data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1934-z). BMC Bioinformatics. doi: 10.1186/s12859-017-1934-z.
 3. Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, Preibisch S, Rueden C, Saalfeld S, Schmid B, Tinevez JY, White DJ, Hartenstein V, Eliceiri K, Tomancak P, Cardona A.(2012). [Fiji: an open-source platform for biological-image analysis](https://www.nature.com/articles/nmeth.2019). Nat Methods. doi: 10.1038/nmeth.2019
-4. Peng T, Thorn K, Schroeder T, Wang L, Theis FJ, Marr C, Navab N (2017). [A BaSiC tool for background and shading correction of optical microscopy images.](https://www.nature.com/articles/ncomms14836) Nat Commun. doi: 10.1038/ncomms14836.
